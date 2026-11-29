@@ -100,3 +100,13 @@ def load_usage_logs(filename="screen_time_logs.csv"):
     if skipped > 0:
         print(f"[WARNING] Safely skipped {skipped} corrupted CSV row(s).")
     return records
+    
+    def summarize_records(records):
+    """Returns total count of productive vs entertainment log objects."""
+    productive_count = sum(1 for r in records if isinstance(r, ProductiveApp))
+    entertainment_count = len(records) - productive_count
+    return {
+        "total": len(records),
+        "productive": productive_count,
+        "entertainment": entertainment_count,
+    }
