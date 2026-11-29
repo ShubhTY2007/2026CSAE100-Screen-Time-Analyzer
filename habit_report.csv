@@ -1,0 +1,9 @@
+App_Name,Category,Total_Minutes,Total_Opens,Distraction_Score,Habit_Status,Triggered_Alerts
+Instagram,Social,218,48,100,OVERUSE ALERT,Binge Usage (>120m); Excessive Opens (>25); Late-Night Scrolling (12AM-4AM)
+BGMI,Gaming,218,17,40,MODERATE,Binge Usage (>120m)
+YouTube,Social,172,25,30,MODERATE,Late-Night Scrolling (12AM-4AM)
+WhatsApp,Social,134,51,30,MODERATE,Excessive Opens (>25)
+Calculator,Utilities,180,38,0,BALANCED,None
+VS Code,Study,258,25,0,BALANCED,None
+Google Maps,Utilities,55,10,0,BALANCED,None
+Canvas LMS,Study,29,4,0,BALANCED,None
