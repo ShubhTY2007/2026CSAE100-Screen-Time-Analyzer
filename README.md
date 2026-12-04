@@ -1,4 +1,4 @@
-# 2026CSAE100-Screen-Time-Analyzer
+# Screen-Time-Analyzer
 Personal Screen-Time &amp; App Distraction Analyzer built in Python (OOP, CSV, Matplotlib)
 # Personal Screen-Time & App Distraction Analyzer
 **Course:** Computational Thinking and Programming (2026CSAE100) — Bennett University
